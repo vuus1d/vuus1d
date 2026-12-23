@@ -19,7 +19,6 @@
 - ☕ Junior **Java / Backend** developer from Kazakhstan
 - 🎓 2nd-year **Software Engineering** student at Astana IT University
 - 🚀 Grant student at **EPAM × Tech Orda**: Java Development with AI Tools
-- 🌱 Currently learning **Go**
 - 💼 4 months of commercial Java development at **Bridge.kz**: REST APIs, PostgreSQL, payment gateway and SMS integrations, CI/CD
 - 🧮 Former math mentor: 78 students, 97% continued their studies
 - 🥋 Candidate Master of Sport in karate
@@ -32,13 +31,7 @@
 **Backend**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,spring,python,postgres,mysql,mongodb" alt="Java, Spring Boot, Python, PostgreSQL, MySQL, MongoDB" />
-</p>
-
-**Currently learning**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=go" alt="Go" />
+  <img src="https://skillicons.dev/icons?i=java,spring,go,python,postgres,mysql,mongodb" alt="Java, Spring Boot, Go, Python, PostgreSQL, MySQL, MongoDB" />
 </p>
 
 **Frontend**
