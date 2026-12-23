@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="mailto:honornurasyl@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://t.me/raisnurasy1"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <a href="https://t.me/raisnurasyl"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
   <img src="https://komarev.com/ghpvc/?username=vuus1d&color=7F52FF&style=for-the-badge&label=Views" alt="Profile views" />
 </p>
 
