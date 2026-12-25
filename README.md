@@ -37,7 +37,7 @@
 **Backend**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=spring,nodejs,express" alt="Spring Boot, Node.js, Express" />
+  <img src="https://skillicons.dev/icons?i=spring,nodejs" alt="Spring Boot, Node.js" />
 </p>
 
 **Frontend**
